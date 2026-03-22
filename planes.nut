@@ -182,7 +182,7 @@ function Planes::FindAirportPair(airport_type)
         break;
     }
 
-    if (!AIMap.IsValidTile(first))
+    if (first == null || !AIMap.IsValidTile(first))
     {
         Log.Warning("Couldn't find a suitable first town to build an airport in", Log.LVL_INFO);
         return -1;
@@ -253,7 +253,7 @@ function Planes::FindAirportPair(airport_type)
         break;
     }
 
-    if (!AIMap.IsValidTile(second))
+    if (second == null || !AIMap.IsValidTile(second))
     {
         Log.Warning("Couldn't find a suitable second town to build an airport in", Log.LVL_INFO);
         return -1;
